@@ -29,7 +29,7 @@
     "morgan": "*",
     "msg91": "*",
     "msg91-sms": "*",
-    "multer": "0.1.8",
+    "multer": "2.1.0",
     "node-gcm": "^0.9.15",
     "orchestrate": "*",
     "passport": "*",
